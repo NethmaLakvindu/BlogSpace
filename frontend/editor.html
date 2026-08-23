@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Write a Post – BlogSpace</title>
+  <meta name="description" content="Create or edit a blog post on BlogSpace." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-wrapper">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">BlogSpace</a>
+      <div class="navbar-links" id="nav-links"></div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="editor-wrapper">
+
+        <div class="page-header">
+          <h1 id="page-title">New Post</h1>
+        </div>
+
+        <div id="form-alert" class="alert"></div>
+
+        <form id="blog-form" novalidate>
+          <input
+            class="editor-title-input"
+            type="text"
+            id="title-input"
+            name="title"
+            placeholder="Your post title…"
+            maxlength="255"
+            required
+          />
+
+          <textarea
+            class="editor-content-area"
+            id="content-input"
+            name="content"
+            placeholder="Write your post content here…"
+            required
+          ></textarea>
+
+          <div class="editor-actions">
+            <a href="index.html" class="btn btn-secondary">Cancel</a>
+            <button type="submit" id="submit-btn" class="btn btn-primary">
+              Publish Post
+            </button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 BlogSpace Built By LakvinduProjects</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/editor.js"></script>
+</body>
+</html>
